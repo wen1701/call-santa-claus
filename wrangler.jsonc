@@ -1,0 +1,30 @@
+// Add your own account_id and custom domain before deployment.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "call-santa-claus",
+  "main": "src/server.ts",
+  "compatibility_date": "2026-11-23",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "FAMILIES",
+        "class_name": "Family"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Family"
+      ]
+    }
+  ],
+  "workers_dev": true
+}

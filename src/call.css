@@ -1,0 +1,290 @@
+/* Base call rules load with the call screen, not the homepage. */
+/* The call is a compact sheet: captions scroll, controls remain in reach. */
+dialog.call-dialog { width: min(520px, calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: hidden; }
+.call-dialog .modal-inner { padding: 22px 26px 16px; max-height: calc(100dvh - 26px); display: flex; flex-direction: column; }
+.call-dialog .modal-inner > h2 { font-size: 25px; margin: 0 30px 0 0; flex-shrink: 0; }
+.voice-call { display: flex; flex-direction: column; align-items: center; min-height: 0; text-align: center; }
+.call-portrait { width: 134px; height: 158px; position: relative; flex-shrink: 0; margin: 22px auto 23px; border-radius: 80px 80px 64px 64px; isolation: isolate; box-shadow: 0 0 0 5px #f0dfb1, 0 0 0 6px #d5b56e; }
+.call-portrait img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; position: relative; display: block; }
+.voice-ripple { position: absolute; inset: -7px; border: 2px solid #b6a24b; border-radius: inherit; opacity: 0; pointer-events: none; z-index: -1; }
+.speaking .voice-ripple { animation: voice-ripple 1.6s ease-out infinite; }
+.speaking .voice-ripple-delay { animation-delay: .8s; }
+.call-portrait.speaking { box-shadow: 0 0 0 5px #eed48a, 0 0 0 7px #b6a24b; }
+@keyframes voice-ripple { from { transform: scale(1); opacity: .55; } to { transform: scale(calc(1.2 + var(--voice-level, 0) * .12)); opacity: 0; } }
+.call-live { position: absolute; bottom: -9px; left: 50%; transform: translateX(-50%); background: #fffdf4; box-shadow: 0 3px 15px #334b1920; border: 1px solid #ddcca7; border-radius: 20px; padding: 7px 12px; font-size: 9px; letter-spacing: 1px; white-space: nowrap; font-weight: 800; }
+.call-status { font-size: 14px; color: #526548; line-height: 1.5; flex-shrink: 0; }
+.call-clock { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 11px; color: #667556; margin: 8px 0 12px; flex-shrink: 0; }
+.call-timer { font-size: 16px; color: var(--green); font-variant-numeric: tabular-nums; }
+.call-clock-low, .call-clock-low .call-timer { color: var(--red); }
+.call-limit-hint { margin: 0 0 8px; font-size: 11px; line-height: 1.4; color: var(--red); flex-shrink: 0; }
+.caption { width: 100%; min-height: 64px; max-height: 170px; overflow-y: auto; overflow-wrap: anywhere; overscroll-behavior: contain; padding: 14px 16px; border: 1px solid #e5dfce; background: #fffdf7; border-radius: 14px; font-size: 14px; line-height: 1.6; text-align: left; margin: 8px 0 0; }
+.caption .caption-speaker { display: block; font-weight: 800; color: var(--green); margin-bottom: 4px; font-size: 11px; }
+.caption-turn { margin: 0; }
+.caption-turn + .caption-turn { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; }
+.caption-user.partial { color: #56665b; }
+.call-actions { width: 100%; flex-shrink: 0; padding-top: 16px; }
+.call-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 340px; margin: 0 auto; }
+.call-controls-connecting { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 240px; }
+.call-action { border: 0; background: transparent; color: var(--green); display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 88px; padding: 0 2px 4px; font: inherit; font-size: 12px; font-weight: 700; line-height: 1.4; border-radius: 12px; }
+.control-disc { width: 54px; height: 54px; display: grid; place-items: center; border: 1px solid #ccd4b9; border-radius: 50%; background: #e9eddb; transition: background .15s, transform .15s; }
+.control-disc svg { width: 22px; height: 22px; }
+.call-action:not(:disabled):hover .control-disc { transform: translateY(-2px); background: #dfe6cb; }
+.call-action.hangup .control-disc { background: var(--red); color: #fff; border-color: var(--red); box-shadow: 0 3px 0 #75182a; }
+.call-action.muted .control-disc { background: #f3d1cc; color: #972b3c; border-color: #dbb0aa; }
+.call-action.interrupt-button .control-disc svg { width: 18px; height: 18px; fill: currentColor; }
+.audio-replay { display: flex; justify-content: center; align-items: center; gap: 7px; width: 100%; min-height: 44px; margin-top: 4px; padding: 8px; border: 1px solid transparent; border-radius: 10px; background: transparent; color: #486249; font: inherit; font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.audio-replay:hover, .audio-replay.audio-blocked { background: #e9eddb; border-color: #ccd4b9; }
+.call-actions .fine-print { font-size: 11px; line-height: 1.5; margin: 4px auto 0; max-width: 330px; }
+@media (max-width: 767px) {
+  .call-dialog .modal-inner { padding: 20px 18px 14px; }
+  .call-dialog .modal-inner > h2 { font-size: 23px; }
+}
+@media (max-height: 700px) {
+  .call-dialog .modal-inner { padding: 14px 16px 10px; }
+  .call-dialog .modal-inner > h2 { font-size: 21px; }
+  .voice-call .call-portrait { width: 90px; height: 104px; margin: 16px auto 19px; }
+  .call-clock { margin: 4px 0; }
+  .caption { min-height: 48px; padding: 10px 12px; }
+  .call-actions { padding-top: 10px; }
+  .control-disc { width: 46px; height: 46px; }
+  .call-action { min-height: 73px; gap: 6px; font-size: 11px; }
+  .call-actions .fine-print { font-size: 10px; }
+}
+@media (max-height: 460px) {
+  .voice-call .call-portrait { display: none; }
+  .voice-call .call-status { margin-top: 8px; }
+  .call-actions .fine-print { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .speaking .voice-ripple { animation: none; opacity: .4; transform: scale(1.1); }
+  .speaking .voice-ripple-delay { display: none; }
+}
+/* Dedicated phone surface: portrait and actual audio halo carry the scene. */
+dialog.call-dialog.phone-dialog {
+  --phone-ink: #fff3dc; --phone-muted: #bfcec5; --phone-gold: #e7ca8b;
+  width: min(480px, calc(100% - 32px)); height: min(780px, calc(100dvh - 32px)); max-height: calc(100dvh - 32px);
+  color: var(--phone-ink); border: 1px solid #b9a66b55; border-radius: 32px;
+  background: radial-gradient(ellipse at 50% 37%, #315b48 0, #163d32 43%, #0d2925 100%);
+  box-shadow: 0 24px 100px #04151288;
+}
+dialog.call-dialog.phone-dialog::before { display: none; }
+.call-dialog.phone-dialog .modal-inner { height: 100%; max-height: none; padding: 30px 28px 20px; background: transparent; overflow: hidden; }
+.call-dialog.phone-dialog .modal-inner > h2 { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.call-dialog.phone-dialog .modal-close { display: none; }
+.call-dialog.phone-dialog .phone-call { height: 100%; width: 100%; gap: 0; }
+.phone-identity { flex: 0 0 auto; }
+.phone-identity .phone-origin { margin: 0 0 6px; color: var(--phone-gold); text-transform: uppercase; letter-spacing: .22em; font-size: 10px; font-weight: 800; }
+.phone-identity h3 { margin: 0; color: var(--phone-ink); font-family: var(--display, Georgia, serif); font-size: 40px; line-height: 1.15; }
+.phone-identity .phone-disclosure { margin: 6px 0 0; color: var(--phone-muted); font-size: 11px; }
+.call-dialog.phone-dialog .phone-call .call-portrait {
+  display: block; width: clamp(132px, 29dvh, 232px); height: clamp(132px, 29dvh, 232px);
+  border-radius: 50%; margin: auto auto 28px; flex-shrink: 1; min-height: 80px; aspect-ratio: 1;
+  box-shadow: 0 0 0 5px #d3bc7d14, 0 0 0 6px #e7ca8b70, 0 16px 44px #061b2266;
+}
+.call-dialog.phone-dialog .phone-call .call-portrait img { object-position: center 34%; }
+.call-dialog.phone-dialog .phone-call .call-portrait.speaking { box-shadow: 0 0 0 5px #e7ca8b22, 0 0 0 7px #e7ca8baa, 0 0 60px #dfc27a20; }
+.call-dialog.phone-dialog .voice-ripple { border-color: #e7ca8b; }
+.call-dialog.phone-dialog .call-status { color: var(--phone-ink); font-size: 16px; min-height: 24px; }
+.call-dialog.phone-dialog .call-clock { background: transparent; color: var(--phone-muted); padding: 0; margin: 8px 0 0; font-size: 12px; }
+.call-dialog.phone-dialog .call-clock .call-timer { color: var(--phone-muted); font-size: 13px; font-weight: 500; }
+.call-dialog.phone-dialog .call-clock-low, .call-dialog.phone-dialog .call-clock-low .call-timer, .call-dialog.phone-dialog .call-limit-hint { color: #ffdc9b; }
+.call-dialog.phone-dialog .call-limit-hint { margin: 6px 0 0; }
+.call-dialog.phone-dialog .caption { background: #09251fd9; color: var(--phone-ink); border: 1px solid #b3c3a43b; border-radius: 18px; flex: 0 1 150px; min-height: 60px; max-height: 150px; margin: 18px 0 0; padding: 14px 16px; font-size: 14px; }
+.call-dialog.phone-dialog .caption .caption-speaker { color: var(--phone-gold); }
+.call-dialog.phone-dialog .caption-user.partial { color: var(--phone-muted); }
+.call-dialog.phone-dialog .caption-turn + .caption-turn { border-color: #bdcdbf38; }
+.call-dialog.phone-dialog .phone-call .call-actions { position: relative; margin-top: auto; padding-top: 24px; }
+.call-dialog.phone-dialog .call-controls { max-width: 320px; gap: 12px; }
+.call-dialog.phone-dialog .call-controls-connecting { max-width: 240px; }
+.call-dialog.phone-dialog .call-action { color: var(--phone-ink); font-size: 12px; min-height: 90px; gap: 9px; }
+.call-dialog.phone-dialog .control-disc { width: 62px; height: 62px; background: #d6e4d01b; border: 1px solid #c5d8c440; color: var(--phone-ink); }
+.call-dialog.phone-dialog .call-action:not(:disabled):hover .control-disc { background: #d6e4d033; }
+.call-dialog.phone-dialog .call-action[aria-pressed=true] .control-disc { background: #fff3dc; color: #17392f; border-color: #fff3dc; }
+.call-dialog.phone-dialog .call-action.hangup .control-disc { background: #be3049; border-color: #db5267; box-shadow: 0 4px 14px #020a1040; }
+.call-dialog.phone-dialog .call-action.hangup:hover .control-disc { background: #d13b56; }
+.call-dialog.phone-dialog button:focus-visible, .call-dialog.phone-dialog summary:focus-visible, .call-dialog.phone-dialog .caption:focus-visible, .call-dialog.phone-dialog .call-problem:focus-visible { outline: 3px solid #f2d28e; outline-offset: 4px; }
+.phone-more { position: static; width: fit-content; margin: 4px auto 0; }
+.phone-more summary { min-height: 44px; min-width: 88px; display: flex; align-items: center; justify-content: center; gap: 7px; color: var(--phone-muted); font-size: 12px; cursor: pointer; list-style: none; border-radius: 14px; }
+.phone-more summary::-webkit-details-marker { display: none; }
+.phone-more-panel { position: absolute; z-index: 3; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); width: 240px; max-width: calc(100vw - 48px); padding: 6px; border: 1px solid #91ab8b; background: #193e33; border-radius: 16px; box-shadow: 0 12px 32px #031a24aa; }
+.phone-more-panel button { width: 100%; min-height: 46px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; color: #fff3dc; border: 0; background: transparent; border-radius: 10px; font: inherit; font-size: 13px; text-align: left; }
+.phone-more-panel button:hover { background: #ffffff12; }
+.call-dialog.phone-dialog .audio-replay.audio-blocked { color: #fff3dc; background: #fff3dc12; border-color: #e7ca8b88; margin-top: 10px; }
+.call-dialog.phone-dialog .call-problem { flex: 0 1 auto; min-height: 0; overflow-y: auto; color: #fff3dc; background: #09251fcf; border: 1px solid #e7ca8b66; border-radius: 18px; padding: 16px; margin: 16px 0 0; font-size: 14px; }
+.call-dialog.phone-dialog .call-problem strong { color: #ffdc9b; }
+.call-dialog.phone-dialog .call-problem p { margin: 8px 0; }
+.call-dialog.phone-dialog .call-recovery .secondary { color: #fff3dc; background: transparent; border-color: #bfcec566; }
+.call-dialog.phone-dialog .reply-delay { color: #fff3dc; background: #634c2666; font-size: 12px; margin: 8px 0; padding: 8px 12px; flex-shrink: 0; }
+.call-dialog.phone-dialog .call-actions .fine-print { color: #ffdc9b; }
+.call-dialog.phone-dialog .phone-call[data-captions=true] .call-portrait { width: clamp(96px, 19dvh, 160px); height: clamp(96px, 19dvh, 160px); margin-bottom: 20px; }
+.call-dialog.phone-dialog .phone-call[data-problem=true] .call-portrait { width: 100px; height: 100px; margin: 22px auto 8px; flex-shrink: 0; }
+@media (max-width: 600px) {
+  dialog.call-dialog.phone-dialog { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+  .call-dialog.phone-dialog .modal-inner { padding: max(28px, env(safe-area-inset-top)) 24px max(16px, env(safe-area-inset-bottom)); }
+}
+@media (max-height: 680px) {
+  .call-dialog.phone-dialog .modal-inner { padding-top: 18px; padding-bottom: 8px; }
+  .phone-identity h3 { font-size: 32px; }
+  .call-dialog.phone-dialog .phone-call .call-portrait { width: 150px; height: 150px; margin-bottom: 18px; }
+  .call-dialog.phone-dialog .phone-call[data-captions=true] .call-portrait { width: 90px; height: 90px; margin: 18px auto 14px; }
+  .call-dialog.phone-dialog .phone-call .call-actions { padding-top: 14px; }
+  .call-dialog.phone-dialog .caption { max-height: 100px; min-height: 48px; margin-top: 12px; }
+  .call-dialog.phone-dialog .control-disc { width: 52px; height: 52px; }
+  .call-dialog.phone-dialog .call-action { min-height: 76px; }
+}
+@media (max-height: 460px) {
+  .call-dialog.phone-dialog .phone-call .call-portrait { display: none; }
+  .phone-identity .phone-origin, .phone-identity .phone-disclosure { display: none; }
+  .phone-identity h3 { font-size: 24px; }
+  .call-dialog.phone-dialog .call-status { font-size: 13px; }
+  .call-dialog.phone-dialog .caption { flex-basis: 64px; min-height: 40px; margin-top: 6px; }
+  .call-dialog.phone-dialog .phone-call .call-actions { padding-top: 8px; }
+  .phone-more summary { min-height: 32px; }
+}
+.call-dialog.phone-dialog .call-action[aria-pressed=true]:not(:disabled):hover .control-disc { background: #fff3dc; color: #17392f; }
+/* Native radios preserve keyboard behavior inside a compact app-style selector. */
+.preflight-scroll .call-mode-picker { min-width: 0; margin: 18px 0; padding: 0; border: 0; text-align: left; }
+.call-mode-picker legend { padding: 0; margin-bottom: 10px; color: #526458; font-size: 12px; font-weight: 600; line-height: 1.4; }
+.call-mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; padding: 5px; border-radius: 20px; background: #e8ecdf; border: 1px solid #dce2d3; }
+.call-mode-options .call-mode-option { position: relative; display: block; min-width: 0; margin: 0; cursor: pointer; }
+.call-mode-option input { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.call-mode-option .call-mode-surface { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 64px; padding: 10px 12px; margin: 0; border-radius: 15px; color: #496052; font-size: 15px; font-weight: 600; line-height: 1.2; transition: background-color .16s, color .16s, box-shadow .16s; }
+.call-mode-surface > svg { flex: 0 0 auto; stroke-width: 1.8; }
+.call-mode-label { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.call-mode-label small { font-size: 10px; font-weight: 500; line-height: 1.2; }
+.call-mode-option:hover .call-mode-surface { background: #f4f6ed; }
+.call-mode-option input:checked + .call-mode-surface { color: #fffaf0; background: #174b3b; box-shadow: 0 2px 5px #143b2924; }
+.call-mode-option input:focus-visible + .call-mode-surface { outline: 3px solid #98713a; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .call-mode-option .call-mode-surface { transition: none; } }
+.santa-video { position: absolute; inset: 0; opacity: 0; overflow: hidden; border-radius: inherit; background: #0a1c19; }
+[data-video-ready=true] .santa-video { opacity: 1; }
+/* Video is the entire call surface; controls stay readable above the live scene. */
+dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: min(940px, calc(100% - 40px)); max-width: min(940px, calc(100% - 40px)); background: #101917; border-color: #ffffff22; }
+.call-dialog.phone-dialog:has(.phone-call[data-video=true]) .modal-inner { padding: 0; border-top: 0; }
+.call-dialog.phone-dialog .phone-call[data-video=true] { position: relative; isolation: isolate; padding: 28px 28px 18px; align-items: flex-start; text-align: left; overflow: hidden; border-radius: inherit; }
+.call-dialog.phone-dialog .phone-call[data-video=true]::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, #07100ed9 0%, #07100e33 28%, transparent 47%, #07100e55 65%, #07100ef0 100%); }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-portrait,
+.call-dialog.phone-dialog .phone-call[data-video=true][data-captions=true] .call-portrait,
+.call-dialog.phone-dialog .phone-call[data-video=true][data-problem=true] .call-portrait { display: block; position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; min-height: 0; max-height: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; aspect-ratio: auto; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-portrait > img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; }
+.call-dialog.phone-dialog .phone-call[data-video=true][data-live=true] .call-portrait > img { filter: blur(24px); opacity: .3; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .voice-ripple { display: none; }
+.phone-call[data-video=true] .santa-video { background: transparent; }
+.phone-call[data-video=true] .santa-video video { object-position: 68% 50%; }
+.phone-call[data-video=true][data-framing=scene] .santa-video video { object-position: center; }
+.call-dialog.phone-dialog .phone-call[data-video=true][data-framing=scene] .call-portrait > img { object-fit: contain; object-position: center; }
+/* Tuned against live Santa Fireplace Front: keep the face close without a new stream. */
+.phone-call[data-video=true][data-framing=portrait] .santa-video,
+.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: scale(1.25); transform-origin: 68% 35%; }
+@media (min-width: 601px) and (min-height: 501px) {
+  .phone-call[data-video=true][data-framing=portrait] .santa-video,
+.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: scale(1.45); }
+}
+@media (max-height: 500px) {
+  .phone-call[data-video=true][data-framing=portrait] .santa-video,
+.phone-call[data-video=true][data-framing=portrait] .call-portrait > img { transform: none; }
+}
+
+.phone-call[data-video=true] .phone-identity { padding-right: 140px; text-shadow: 0 2px 12px #0008; }
+.phone-call[data-video=true] .phone-identity h3 { font-family: var(--sans, system-ui, sans-serif); font-size: 32px; letter-spacing: -.03em; }
+.phone-call[data-video=true] .phone-origin { display: none; }
+.phone-call[data-video=true] .phone-disclosure { color: #f4eee3; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-status { font-size: 13px; margin-top: 16px; max-width: calc(100% - 130px); text-shadow: 0 1px 8px #000; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-clock { color: #fff3dc; font-size: 11px; margin-top: 4px; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-clock .call-timer { color: inherit; font-variant-numeric: tabular-nums; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-limit-hint { font-size: 11px; max-width: calc(100% - 130px); }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-actions { flex: 0 0 auto; width: 100%; margin-top: 12px; padding-top: 0; text-align: center; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-controls { padding: 12px 16px 4px; border-radius: 28px; background: #17211cc7; border: 1px solid #ffffff26; backdrop-filter: blur(16px); max-width: 320px; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .control-disc { background: #ffffff26; border-color: #ffffff30; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .hangup .control-disc { background: #dd304b; border-color: #fa6980; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .caption { margin: auto auto 0; flex: 0 1 120px; width: min(100%, 580px); background: #10221be8; }
+.call-dialog.phone-dialog .phone-call[data-video=true]:not([data-captions=true]) .call-actions { margin-top: auto; }
+.call-dialog.phone-dialog .phone-call[data-video=true][data-problem=true] .call-actions { margin-top: 16px; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-problem { margin: auto auto 0; width: min(100%, 500px); background: #10221bef; }
+.phone-call[data-video=true] .video-fallback, .phone-call[data-video=true] .reply-delay { max-width: calc(100% - 130px); color: #fff3dc; background: #10221bdd; padding: 8px 12px; border-radius: 10px; font-size: 12px; }
+.local-camera { position: absolute; z-index: 2; top: 24px; right: 24px; width: 112px; display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: center; }
+.local-camera video { width: 112px; height: 150px; object-fit: cover; transform: scaleX(-1); background: #17211c; border: 1px solid #ffffff70; border-radius: 16px; box-shadow: 0 8px 24px #0005; }
+.camera-toggle { display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 44px; border-radius: 14px; padding: 7px; background: #17211cdd; color: #fff; border: 1px solid #ffffff44; font: inherit; font-size: 11px; cursor: pointer; }
+.local-camera small { color: #fff3dc; text-shadow: 0 1px 5px #000; font-size: 10px; }
+.local-camera p { font-size: 11px; line-height: 1.4; background: #17211cef; color: #fff3dc; padding: 8px; border-radius: 10px; margin: 2px 0; }
+@media (max-width: 600px) {
+  dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] { padding: max(24px, env(safe-area-inset-top)) 20px max(12px, env(safe-area-inset-bottom)); }
+  .local-camera { top: max(24px, env(safe-area-inset-top)); right: 16px; width: 96px; }
+  .local-camera video { width: 96px; height: 128px; }
+  .phone-call[data-video=true] .phone-identity { padding-right: 110px; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-status { max-width: calc(100% - 110px); }
+}
+@media (max-height: 500px) {
+  .call-dialog.phone-dialog .phone-call[data-video=true] { padding: 12px 18px; }
+  .phone-call[data-video=true] .phone-identity h3 { font-size: 24px; }
+  .phone-call[data-video=true] .phone-disclosure { display: block; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-status { margin-top: 6px; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-controls { padding-top: 6px; }
+  .local-camera { top: 12px; right: 16px; width: 88px; }
+  .local-camera video { width: 88px; height: 100px; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .caption { position: absolute; left: 18px; bottom: 145px; width: calc(100% - 145px); max-height: 70px; min-height: 40px; }
+}
+
+@media (max-height: 500px) and (max-width: 1000px) {
+  dialog.call-dialog.phone-dialog:has(.phone-call[data-video=true]) { width: 100%; max-width: 100%; height: 100dvh; max-height: 100dvh; margin: 0; border-radius: 0; border: 0; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-actions { margin-top: auto; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-problem { max-height: 180px; margin-top: 12px; width: calc(100% - 150px); }
+}
+
+/* Quiet, touch-first call chrome. Names remain available to assistive technology. */
+.call-dialog.phone-dialog .call-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.call-dialog.phone-dialog .phone-identity h3 { font-family: var(--sans, system-ui, sans-serif); font-weight: 600; letter-spacing: -.035em; }
+.call-dialog.phone-dialog .call-clock { gap: 0; margin-top: 8px; }
+.call-dialog.phone-dialog .call-clock .call-timer { font-size: 15px; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.call-dialog.phone-dialog .call-controls {
+  display: flex; align-items: center; justify-content: center; gap: 16px;
+  width: fit-content; max-width: 100%; padding: 12px; border-radius: 44px;
+  background: #202322b8; border: 1px solid #ffffff20; box-shadow: 0 12px 36px #0003;
+  backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+}
+.call-dialog.phone-dialog .call-action { flex: 0 0 auto; padding: 0; min-height: 56px; width: 56px; gap: 0; border-radius: 50%; }
+.call-dialog.phone-dialog .control-disc { width: 56px; height: 56px; background: #ffffff20; color: #fff; border: 0; box-shadow: none; }
+.call-dialog.phone-dialog .control-disc svg { width: 24px; height: 24px; stroke-width: 1.8; }
+.call-dialog.phone-dialog .call-action.hangup .control-disc { background: #f04452; border: 0; box-shadow: none; }
+.call-dialog.phone-dialog .call-action.hangup .control-disc svg { transform: rotate(135deg); }
+.call-dialog.phone-dialog .call-action:not(:disabled):hover .control-disc { transform: none; background: #ffffff38; }
+.call-dialog.phone-dialog .call-action.hangup:not(:disabled):hover .control-disc { background: #ff5562; }
+.call-dialog.phone-dialog .call-action:active .control-disc, .camera-toggle:active { scale: .94; }
+.call-dialog.phone-dialog .phone-more { margin: 0; flex: 0 0 auto; }
+.call-dialog.phone-dialog .phone-more summary { width: 56px; min-width: 56px; height: 56px; min-height: 56px; border-radius: 50%; background: #ffffff20; color: #fff; }
+.phone-more[open] summary { background: #ffffff38; }
+.phone-more-panel { background: #252a28f5; border-color: #ffffff30; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-controls { padding: 12px; border-radius: 44px; max-width: 100%; background: #202322b8; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-clock { margin-top: 8px; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-clock .call-timer { font-size: 14px; color: #ffffffe0; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .call-clock-low .call-timer { color: #ffdc9b; }
+.call-dialog.phone-dialog .phone-call[data-video=true] .hangup .control-disc { background: #f04452; }
+.call-dialog.phone-dialog .phone-call[data-video=true] { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+.local-camera { align-items: flex-end; }
+.camera-toggle { width: 48px; height: 48px; min-height: 48px; border-radius: 50%; padding: 0; background: #202322aa; border: 1px solid #ffffff30; backdrop-filter: blur(20px); }
+.camera-toggle svg { width: 22px; height: 22px; stroke-width: 1.8; }
+.local-camera[data-active=true] .camera-toggle { position: absolute; right: 6px; bottom: 6px; width: 44px; height: 44px; min-height: 44px; }
+.local-camera p { position: absolute; top: 100%; right: 0; width: 180px; text-align: left; }
+@media (max-width: 360px) {
+  .call-dialog.phone-dialog .call-controls { gap: 10px; padding: 10px; }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .call-controls { padding: 10px; }
+  .call-dialog.phone-dialog .call-action, .call-dialog.phone-dialog .control-disc { width: 52px; height: 52px; min-height: 52px; }
+  .call-dialog.phone-dialog .phone-more summary { width: 52px; min-width: 52px; height: 52px; min-height: 52px; }
+}
+@media (max-height: 500px) {
+  .call-dialog.phone-dialog .phone-call[data-video=true] { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .call-dialog.phone-dialog .phone-call[data-video=true] .caption { bottom: 106px; }
+}
+.call-dialog.phone-dialog .phone-call .call-action[aria-pressed=true] .control-disc,
+.call-dialog.phone-dialog .phone-call .call-action[aria-pressed=true]:not(:disabled):hover .control-disc { background: #f7f7f2; color: #202724; }
+
+.preflight-scroll .preflight-summary { margin: 0 0 16px; gap: 18px; }
+.preflight-summary > div { text-align: left; }
+.preflight-summary > div > p { margin: 0 0 6px; color: #173e31; font-size: 21px; font-weight: 700; line-height: 1.3; }
+.preflight-summary > div > span { display: block; color: #526458; font-size: 12px; line-height: 1.5; }
+.preflight-scroll .preflight-disclosure { margin: 12px 0; line-height: 1.6; }
+.preflight-summary + .call-mode-picker { margin-top: 0; }

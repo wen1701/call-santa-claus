@@ -1,0 +1,206 @@
+[
+  {
+    "href": "/brand/launch/launch-640x1136-v1.png",
+    "width": 640,
+    "height": 1136,
+    "media": "(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-1136x640-v1.png",
+    "width": 1136,
+    "height": 640,
+    "media": "(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-750x1334-v1.png",
+    "width": 750,
+    "height": 1334,
+    "media": "(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-1334x750-v1.png",
+    "width": 1334,
+    "height": 750,
+    "media": "(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1242x2208-v1.png",
+    "width": 1242,
+    "height": 2208,
+    "media": "(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2208x1242-v1.png",
+    "width": 2208,
+    "height": 1242,
+    "media": "(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1125x2436-v1.png",
+    "width": 1125,
+    "height": 2436,
+    "media": "(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2436x1125-v1.png",
+    "width": 2436,
+    "height": 1125,
+    "media": "(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1170x2532-v1.png",
+    "width": 1170,
+    "height": 2532,
+    "media": "(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2532x1170-v1.png",
+    "width": 2532,
+    "height": 1170,
+    "media": "(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1179x2556-v1.png",
+    "width": 1179,
+    "height": 2556,
+    "media": "(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2556x1179-v1.png",
+    "width": 2556,
+    "height": 1179,
+    "media": "(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1206x2622-v1.png",
+    "width": 1206,
+    "height": 2622,
+    "media": "(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2622x1206-v1.png",
+    "width": 2622,
+    "height": 1206,
+    "media": "(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-828x1792-v1.png",
+    "width": 828,
+    "height": 1792,
+    "media": "(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-1792x828-v1.png",
+    "width": 1792,
+    "height": 828,
+    "media": "(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1242x2688-v1.png",
+    "width": 1242,
+    "height": 2688,
+    "media": "(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2688x1242-v1.png",
+    "width": 2688,
+    "height": 1242,
+    "media": "(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1284x2778-v1.png",
+    "width": 1284,
+    "height": 2778,
+    "media": "(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2778x1284-v1.png",
+    "width": 2778,
+    "height": 1284,
+    "media": "(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1290x2796-v1.png",
+    "width": 1290,
+    "height": 2796,
+    "media": "(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2796x1290-v1.png",
+    "width": 2796,
+    "height": 1290,
+    "media": "(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1320x2868-v1.png",
+    "width": 1320,
+    "height": 2868,
+    "media": "(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2868x1320-v1.png",
+    "width": 2868,
+    "height": 1320,
+    "media": "(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1536x2048-v1.png",
+    "width": 1536,
+    "height": 2048,
+    "media": "(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2048x1536-v1.png",
+    "width": 2048,
+    "height": 1536,
+    "media": "(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1620x2160-v1.png",
+    "width": 1620,
+    "height": 2160,
+    "media": "(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2160x1620-v1.png",
+    "width": 2160,
+    "height": 1620,
+    "media": "(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1640x2360-v1.png",
+    "width": 1640,
+    "height": 2360,
+    "media": "(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2360x1640-v1.png",
+    "width": 2360,
+    "height": 1640,
+    "media": "(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-1668x2388-v1.png",
+    "width": 1668,
+    "height": 2388,
+    "media": "(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2388x1668-v1.png",
+    "width": 2388,
+    "height": 1668,
+    "media": "(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  },
+  {
+    "href": "/brand/launch/launch-2048x2732-v1.png",
+    "width": 2048,
+    "height": 2732,
+    "media": "(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+  },
+  {
+    "href": "/brand/launch/launch-2732x2048-v1.png",
+    "width": 2732,
+    "height": 2048,
+    "media": "(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)"
+  }
+]

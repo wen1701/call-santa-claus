@@ -1,0 +1,633 @@
+{
+  "launch": {
+    "starting": "Starting Call Santa Claus",
+    "poweredBy": "Powered by"
+  },
+  "common": {
+    "somethingWentWrongPleaseTryAgain": "Something went wrong. Please try again.",
+    "callSantaClaus": "Call Santa Claus",
+    "mainNavigation": "Main navigation",
+    "aDirectLineToTheNorthPole": "A direct line to the North Pole",
+    "available": "available",
+    "closeDialog": "Close dialog",
+    "navCalls": "Calls",
+    "navMinutes": "Minutes",
+    "navSettings": "Settings",
+    "skipToContent": "Skip to content",
+    "settingsNotStored": "Your changes work for this visit, but this browser could not save or remove stored settings. Allow site storage and try again.",
+    "tryAgain": "Try again",
+    "requestTimedOut": "This is taking too long. Check your connection and try again.",
+    "networkUnavailable": "You seem to be offline. Reconnect to the internet, then try again.",
+    "close": "Close"
+  },
+  "voice": {
+    "openingALineToTheNorthPole": "Calling the North Pole…",
+    "connectedToTheNorthPole": "Connected to the North Pole",
+    "audioCouldNotStartPleaseEndThe": "We couldn’t play the call’s sound. Check your sound, then call again.",
+    "theConnectionWasLostPleaseTryAgain": "The North Pole line dropped. You can call again.",
+    "theNorthPoleConnectionHadAProblem": "The North Pole connection had a problem. Please try another call.",
+    "waitingForAMerryHello": "Waiting for the North Pole to answer…",
+    "yourCallHasEnded": "Your call has ended.",
+    "theCallHasEnded": "The call has ended.",
+    "thankYouForALittleChristmasMagic": "Thank you for a little Christmas magic.",
+    "pleaseAllowMicrophoneAccessThenTryAgain": "Please allow microphone access, then try again.",
+    "weCouldntConnectThisCallCheckYour": "We couldn’t connect this call. Check your microphone and connection, then try again.",
+    "microphoneControlFailedPleaseEndTheCall": "Microphone control failed. Please end the call.",
+    "liveVoice": "LIVE VOICE",
+    "sayHelloTheyreListening": "Say hello! They’re listening.",
+    "yourMicrophoneConnectsSecurely": "Your microphone connects securely.",
+    "unmuteMicrophone": "Unmute microphone",
+    "muteMicrophone": "Mute microphone",
+    "endCall": "End call",
+    "yourMicrophoneIsMuted": "Your microphone is muted.",
+    "aiVoiceConversation": "AI voice conversation",
+    "connecting": "CONNECTING",
+    "playAudio": "Can’t hear? Play audio",
+    "preparingMicrophone": "Getting your microphone ready…",
+    "microphoneDenied": "Microphone access is blocked. Allow the microphone in your browser’s site settings, then try again.",
+    "microphoneMissing": "No microphone was found. Connect a microphone or try a device with one.",
+    "microphoneBusy": "Your microphone is busy or unavailable. Close other apps using it, then try again.",
+    "browserUnsupported": "Voice calls need a supported browser with microphone access. Open this site in Safari, Chrome, or Edge.",
+    "connectionTimeout": "We couldn’t reach the North Pole. Please call again.",
+    "permissionHelp": "If your browser asks, choose Allow to use your microphone. You can cancel at any time.",
+    "thinking": "{{name}} is thinking…",
+    "speaking": "{{name}} is speaking",
+    "listening": "{{name}} is listening",
+    "you": "You",
+    "timeLeft": "left in this call",
+    "lastThirtySeconds": "About 30 seconds left. Time for one last Christmas wish!",
+    "callStopped": "CALL STOPPED",
+    "ending": "Ending your call…",
+    "backToFriends": "Close",
+    "cancelCall": "Cancel call",
+    "interruptHint": "Speak to interrupt, or tap Stop speaking. Headphones help reduce echo.",
+    "captions": "Live conversation captions",
+    "transcribing": "Listening…",
+    "interrupted": "Interrupted",
+    "stopSpeaking": "Stop speaking",
+    "interrupting": "Stopping…",
+    "interruptFailed": "That did not go through. Try again, or speak to interrupt.",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "muteRinging": "Mute ringing",
+    "unmuteRinging": "Unmute ringing",
+    "audioBlocked": "Tap to hear the call",
+    "noFirstAudio": "We couldn’t hear the North Pole. Please call again.",
+    "noReply": "The North Pole line went quiet. Please call again.",
+    "playbackTimedOut": "Sound stayed blocked, so we stopped the call. Check your browser sound settings before trying again.",
+    "replyDelayed": "Waiting to hear from the North Pole…",
+    "failureUsage": "Time used: {{time}}.",
+    "failurePending": "The call has stopped on this device. Usage is still being confirmed; check Minutes before trying again.",
+    "northPole": "The North Pole",
+    "more": "More",
+    "captionsButton": "Captions",
+    "reconnecting": "Reconnecting to the North Pole…",
+    "microphoneDisconnected": "Your microphone disconnected. Please reconnect it and try again.",
+    "callAgain": "Call again"
+  },
+  "calls": {
+    "aHelloFromTheNorthPole": "A HELLO FROM THE NORTH POLE",
+    "santaAndHisFriendsAreOnlyA": "Let your child talk to Santa online in a live AI conversation, with video when available. Start with 10 free welcome minutes, with usage limits. No download or phone number needed.",
+    "findYourChristmasFriend": "Find your Christmas friend",
+    "meetYourChristmasFriends": "Talk to Santa and his North Pole friends",
+    "readyToChat": "Ready to chat",
+    "aChristmasClassic": "A CHRISTMAS CLASSIC",
+    "cozyConversations": "COZY CONVERSATIONS",
+    "aLittleAdventure": "A LITTLE ADVENTURE",
+    "youreInOnTheMagic": "Easy to set up together",
+    "yourFavoriteCharactersReadyToChat": "Optional details. No account to create.",
+    "realConversationLittleWonders": "Real conversation, little wonders",
+    "aiVoiceCharactersWhoListenAndRespond": "AI voice characters who listen and respond.",
+    "personalizeYourCalls": "Personalize your calls",
+    "yourMicrophoneIsNeededNoCameraIs": "Get your child comfortable and keep the device close enough to hear them. Calls use your microphone. An optional camera self-preview is available only during video calls and stays on your device.",
+    "characterArtworkIsAnIllustrationThisIs": "A live conversation with an AI character and an illustrated portrait. This is not a video call.",
+    "startOurCall": "Start the call",
+    "aCallIsAlreadyActiveItWill": "A call is already active. It will clear shortly after disconnecting.",
+    "viewYourMinutes": "View your minutes",
+    "callCharacter": "Call {{name}}",
+    "callingCharacter": "Calling {{name}}",
+    "helloCharacter": "Call {{name}}",
+    "personalizedFor": "For {{names}}.",
+    "heroTitle": "Call Santa Claus<lineBreak/><emphasis>and make Christmas magic.</emphasis>",
+    "northPoleSeal": "FROM THE<lineBreak/><bold>NORTH POLE</bold>",
+    "portraitButton": "{{label}} — Call {{name}}",
+    "callAllowance": "Up to {{time}}",
+    "responseHint": "Let your child answer in their own time. A short answer is fine, and they can interrupt.",
+    "headphoneHint": "Check the sound and stay nearby. If you hear an echo, lower the speaker volume or use headphones.",
+    "checkingMinutes": "Checking your minutes…",
+    "notEnoughMinutes": "You need at least 15 seconds to start a call. Extra minutes are not available yet.",
+    "afterCallTitle": "A little moment with {{name}}",
+    "afterCallThanks": "A little North Pole memory to share. Take a moment to hear what your child thought.",
+    "limitReached": "Your time for this call is up. Thanks for sharing a little Christmas magic.",
+    "timeUsed": "call time used",
+    "estimatedTime": "estimated call time",
+    "settlementPending": "Your call has stopped on this device. We could not confirm the final balance yet; check Minutes after reconnecting.",
+    "browserBalance": "Your remaining minutes and recent calls are available in this browser’s Minutes tab.",
+    "tryVoiceCall": "Try voice call",
+    "callAgain": "Call again",
+    "heroCallSanta": "Call Santa for your child",
+    "heroDisclosure": "AI conversation · Camera optional · No profile required",
+    "familyStepsLabel": "Getting ready for your child’s call",
+    "familySteps": [
+      {
+        "title": "Make it yours",
+        "body": "Add a first name or Christmas wish if you like. It’s optional."
+      },
+      {
+        "title": "Get comfortable",
+        "body": "Find a quiet spot, check your sound, and allow the microphone."
+      },
+      {
+        "title": "Let them say hello",
+        "body": "Stay nearby while your child chats, wonders, and interrupts."
+      }
+    ],
+    "santaFeature": "A gentle conversation, at your child’s pace.",
+    "optionalPersonalization": "Add a name or wish (optional)",
+    "editPersonalization": "Edit optional call details",
+    "soundCheck": "Play a test chime",
+    "soundPlaying": "Playing chime…",
+    "soundCheckBefore": "A quick speaker check. No microphone or minutes needed.",
+    "soundCheckAfter": "Heard the chime? You’re ready. If not, check your volume or audio output.",
+    "soundCheckError": "The chime could not play. Check your device volume and try again.",
+    "connectedTimeOnly": "Minutes start when you connect.",
+    "preflightDisclosure": "AI voice · Microphone required",
+    "noMinutesTitle": "Not enough call time"
+  },
+  "minutes": {
+    "yourMinutesAreReadyEnjoyALittle": "Your minutes are ready. Enjoy a little more magic!",
+    "timeForALittleWonder": "CALL MINUTES",
+    "moreMomentsMoreMagic": "Your call minutes",
+    "yourFamilysTimeWithTheNorthPole": "Check your remaining time and past calls.",
+    "yourCallTime": "YOUR CALL TIME",
+    "minutesAvailable": "minutes available",
+    "onlyConnectedCallTimeIsCounted": "Only connected call time is counted.",
+    "aLittleMoreTimeTogether": "A little more time together",
+    "noSubscriptionsJustMoments": "No subscriptions. Just moments.",
+    "aFamilyFavorite": "A FAMILY FAVORITE",
+    "minutes": "minutes",
+    "addMinutes": "Add minutes",
+    "comingSoon": "Coming soon",
+    "oneTimePurchase": "One-time purchase",
+    "minutePacksAreNotOnSaleYet": "Minute packs are not on sale yet. Enjoy your complimentary welcome minutes.",
+    "yourLittleMoments": "Call history",
+    "yourFirstMemoryIsJustACall": "Your first memory is just a call away.",
+    "freePreviewTitle": "10 welcome minutes per browser",
+    "freePreviewBody": "Welcome minutes do not refill each day. Extra minutes are not on sale yet.",
+    "startAnotherCall": "Meet your Christmas friends"
+  },
+  "parents": {
+    "makeYourselfAtHome": "MAKE YOURSELF AT HOME",
+    "yourCallSettings": "Make their call a little more personal",
+    "chooseALanguageOrAddOptionalDetails": "Prepare a little Christmas surprise. Add only what you want the character to know.",
+    "loadingSettings": "Loading settings…",
+    "yourFamilyDetailsAndCallHistoryHave": "Your family details and call history have been cleared.",
+    "pleaseCheckEachNameAndAge3": "Please check each name and age (3–17).",
+    "savedTheNorthPoleIsReadyFor": "Saved. The North Pole is ready for your family.",
+    "personalizeYourCalls": "Personalize your calls",
+    "optionalAddUpToFourProfilesOr": "Optional. A first name and a little detail can help start the conversation. You can also call without adding anything.",
+    "youCanCallWithoutAddingAProfile": "You can call without adding a profile.",
+    "firstName": "First name",
+    "whatDoTheyGoBy": "What do they go by?",
+    "age": "Age",
+    "aChristmasWish": "A Christmas wish",
+    "optional": "Optional",
+    "aToyTrainASnowyAdventure": "A toy train, a snowy adventure…",
+    "somethingToCelebrate": "Something to celebrate",
+    "theyHelpedTheirLittleSisterThisWeek": "They helped their little sister this week.",
+    "addAChild": "Add a child",
+    "makeYourselvesAtHome": "Make yourselves at home",
+    "conversationLanguage": "Conversation language",
+    "callProcessingServices": "Calls use Agora, Deepgram, OpenAI, and ElevenLabs. Only share information you’re comfortable including in a conversation.",
+    "saveSettings": "Save settings",
+    "youreInControl": "You’re in control.",
+    "theseAreAiStoryCharactersTheyCan": "These are AI story characters. They can make mistakes. End a call whenever you like.",
+    "noCameraRequired": "No camera required.",
+    "noRecordingsSavedByThisApp": "No recordings saved by this app.",
+    "namesAndWishesStayInThisBrowser": "Names and wishes stay in this browser until you start a call.",
+    "callDurationAndMinuteBalanceAreSaved": "Call duration and minute balance are saved on the server.",
+    "aNoteAboutYourMinutes": "A note about your minutes",
+    "yourBalanceBelongsToThisBrowserClearing": "Your balance belongs to this browser. Clearing cookies or changing devices will not transfer it. Purchases are currently unavailable.",
+    "clearFamilyData": "Clear family data",
+    "thisRemovesFamilyProfilesCallHistoryAnd": "This removes family profiles, call history, and remaining minutes from this browser’s account.",
+    "keepMyData": "Keep my data",
+    "yesClearIt": "Yes, clear it",
+    "childNumber": "Child {{number}}",
+    "removeChild": "Remove child {{number}}",
+    "settingsTitle": "Call settings",
+    "settingsIntro": "A few details for a more personal hello.",
+    "childrenTitle": "Children",
+    "childrenHint": "Optional. Add up to four children.",
+    "callLanguage": "Call language",
+    "installApp": "Add to Home Screen",
+    "nameExample": "First name",
+    "wishExample": "A toy train",
+    "deedExample": "Helped a friend",
+    "optionalAge": "Age (optional, 3–17)",
+    "unsaved": "Unsaved changes",
+    "saved": "All changes saved",
+    "privacyAndData": "Privacy & data",
+    "localDetails": "Details are saved in this browser and shared with our AI services only when you call.",
+    "browserBalance": "Minutes stay with this browser. This app does not save call recordings.",
+    "leaveTitle": "Leave without saving?",
+    "leaveHint": "Your changes have not been saved.",
+    "keepEditing": "Keep editing",
+    "discardChanges": "Discard changes"
+  },
+  "meta": {
+    "callSantaClausALittleChristmasMagic": "Call Santa Claus — A little Christmas magic",
+    "makeALittleChristmasMagicPersonalizedConversations": "Give your child a little Christmas magic with a live AI Santa voice call. Optional personalization, natural replies, and no camera needed.",
+    "thisPathIsALittleSnowy": "This path is a little snowy.",
+    "backToTheNorthPole": "Back to the North Pole",
+    "shareAlt": "Call Santa Claus — live AI voice conversations, with a snowy North Pole village and Santa-phone logo.",
+    "operatingSystem": "Web browser",
+    "browserRequirements": "Requires JavaScript, internet access, and microphone permission for calls"
+  },
+  "characters": {
+    "santa": {
+      "name": "Santa Claus",
+      "short": "Santa",
+      "tag": "A moment just for your child",
+      "description": "A familiar ho ho ho, Christmas wishes, and room for your child’s imagination.",
+      "greeting": "A warm hello from Santa, ready when your child is."
+    },
+    "mrsClaus": {
+      "name": "Mrs. Claus",
+      "short": "Mrs. Claus",
+      "tag": "A warm North Pole welcome",
+      "description": "Cozy stories, cookie secrets, and a little kindness.",
+      "greeting": "Come on in, dear. There is always room for another story."
+    },
+    "comet": {
+      "name": "Comet",
+      "short": "Comet",
+      "tag": "Your new reindeer friend",
+      "description": "Sleigh adventures and giggles with the North Pole crew.",
+      "greeting": "Ready for a little reindeer adventure?"
+    }
+  },
+  "packs": {
+    "hello": {
+      "title": "A little hello",
+      "caption": "One lovely Christmas moment."
+    },
+    "moments": {
+      "title": "More to talk about",
+      "caption": "A few wishes. A few more smiles."
+    },
+    "magic": {
+      "title": "Keep the magic going",
+      "caption": "More North Pole time for the family."
+    }
+  },
+  "errors": {
+    "pleaseUseThisWebsiteToMakeRequests": "Please use this website to make requests.",
+    "minutePurchasesAreNotAvailableYetYour": "Minute purchases are not available yet. Your welcome minutes are ready to use.",
+    "chooseAValidMinutePack": "Choose a valid minute pack.",
+    "checkoutIsTemporarilyUnavailable": "Checkout is temporarily unavailable.",
+    "purchasesAreUnavailable": "Purchases are unavailable.",
+    "invalidReceipt": "Invalid receipt.",
+    "paymentHasNotBeenVerifiedPleaseTry": "Payment has not been verified. Please try again shortly.",
+    "notFound": "Not found",
+    "theServiceIsTemporarilyUnavailablePleaseTry": "The service is temporarily unavailable. Please try again.",
+    "todaysCallLimitHasBeenReachedPlease": "You’ve used today’s call allowance in this browser. Your remaining minutes will still be here when the limit resets.",
+    "aCallIsAlreadyOpenEndIt": "A call is already open. End it before starting another.",
+    "youNeedMoreCallMinutes": "You need more call minutes.",
+    "callDoesNotMatchThisBrowser": "Call does not match this browser.",
+    "pleaseCheckTheFamilyDetailsAndTry": "Please check the family details and try again.",
+    "theNorthPoleCouldNotConnectPlease": "The North Pole could not connect. Please try again. No minutes are used before your call connects.",
+    "networkCallLimit": "This shared network has reached its daily call limit. Your remaining minutes are safe; try again after the reset time.",
+    "videoUnavailable": "Santa video is unavailable. Please try a voice call.",
+    "videoCapacityUnavailable": "Santa’s video line is unavailable right now. You can try a voice call instead."
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "independent": "An independent project. A little North Pole magic.",
+    "navigation": "Useful links",
+    "how": "How it works"
+  },
+  "legal": {
+    "updated": "Last updated: {{date}}",
+    "contactTitle": "Contact",
+    "contactText": "Questions or data requests:",
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, and data deletion.",
+      "intro": "How we handle your information when you call Santa.",
+      "sections": [
+        {
+          "title": "Details you share",
+          "body": "Profiles are optional. Names, ages, wishes, and call preferences stay in this browser until you start a call, when selected details are shared with our AI services. Avoid sharing addresses, school names, or other sensitive information."
+        },
+        {
+          "title": "Voice and video",
+          "body": "Calls send microphone audio and conversation text to communication and AI services. Video calls also use an avatar service. Your camera is off by default; optional self-preview stays on your device. This app does not save call recordings or full transcripts. Providers apply their own retention practices. Ending a call stops microphone and camera access."
+        },
+        {
+          "title": "Storage and security",
+          "body": "A session cookie, lasting up to one year, links this browser to your minutes and history. We keep your balance, up to 50 recent call records, and active-session information. Hosting and processing services receive technical data needed to run the service; an IP-derived value helps prevent abuse."
+        },
+        {
+          "title": "Your choices",
+          "body": "Use Clear family data in Settings to remove profiles, call history, and remaining minutes. Necessary security records are kept separately. Browser storage can also be cleared, but minutes do not transfer between browsers. We update this policy as the service changes."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "description": "Terms for Call Santa Claus: AI conversations, fair use, call minutes, service availability, and privacy.",
+      "intro": "By using Call Santa Claus, you agree to these terms.",
+      "sections": [
+        {
+          "title": "The experience",
+          "body": "Santa and other characters are AI, not real people. Responses may be inaccurate or unsuitable and are not professional advice, emergency help, or promises of gifts. You can end a call at any time."
+        },
+        {
+          "title": "Fair use",
+          "body": "Use the service lawfully. Do not bypass limits, misuse credentials, disrupt calls, or share content without permission. Avoid private or sensitive information about yourself or others."
+        },
+        {
+          "title": "Minutes and availability",
+          "body": "Only connected time uses your minutes. Call and usage limits apply. Minutes stay with this browser and do not transfer when you clear cookies or switch devices. Minute packs are not currently on sale. Calls need microphone permission and internet access; networks, service capacity, or maintenance may interrupt them."
+        },
+        {
+          "title": "Privacy and changes",
+          "body": "Our Privacy Policy explains data handling. Linked websites have their own policies. We may change features or these terms; the date above shows the latest update. Stop using the service if you do not agree."
+        }
+      ]
+    }
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pt": "Português",
+    "zh": "中文"
+  },
+  "seo": {
+    "home": {
+      "path": "/",
+      "title": "Call Santa Claus Online — Free AI Voice Calls for Kids",
+      "description": "Call Santa online and let your child talk to an AI Santa in real time. Start with 10 free welcome minutes. No download or phone number needed. Limits apply.",
+      "index": true
+    },
+    "how": {
+      "path": "/how-it-works",
+      "title": "How to Call Santa Online — Free Calls, Setup & FAQs",
+      "description": "Learn how to call Santa online, personalize an AI conversation, use your free minutes, and fix microphone issues. Voice and optional video explained.",
+      "index": true
+    },
+    "minutes": {
+      "path": "/minutes",
+      "title": "Your Call Minutes — Call Santa Claus",
+      "description": "See your browser’s remaining call time and recent Christmas conversations. Minute purchases are currently unavailable.",
+      "index": false
+    },
+    "settings": {
+      "path": "/parents",
+      "title": "Your Call Settings — Call Santa Claus",
+      "description": "Choose a conversation language, personalize calls with optional details, or clear your browser’s family data.",
+      "index": false
+    },
+    "privacy": {
+      "path": "/privacy",
+      "title": "Privacy Policy — Call Santa Claus",
+      "description": "How Call Santa Claus handles call audio, optional child details, browser storage, and data deletion.",
+      "index": true
+    },
+    "terms": {
+      "path": "/terms",
+      "title": "Terms of Use — Call Santa Claus",
+      "description": "Terms for Call Santa Claus: AI conversations, fair use, call minutes, service availability, and privacy.",
+      "index": true
+    }
+  },
+  "publicContent": {
+    "eyebrow": "A LITTLE NORTH POLE KNOW-HOW",
+    "title": "How to call Santa online",
+    "intro": "Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.",
+    "howTitle": "Start a Santa call in three steps",
+    "steps": [
+      {
+        "title": "Prepare a little surprise",
+        "body": "Start with Santa. Add optional details in Settings, or call without a profile. No account or phone number is needed."
+      },
+      {
+        "title": "Check the sound together",
+        "body": "Find a quiet spot and play the test chime before calling. Allow the microphone when prompted. The camera is off by default; an optional self-preview stays on your device."
+      },
+      {
+        "title": "Let your child say hello",
+        "body": "Stay nearby while your child talks. Short answers are welcome, and they can interrupt. You can mute or end the call at any time."
+      }
+    ],
+    "faqTitle": "Santa call FAQs",
+    "faq": [
+      {
+        "question": "Can my child talk to Santa in real time?",
+        "answer": "It is a live conversation with an AI role-play character, not a person or the real Santa. The characters listen and respond with generated speech and may make mistakes."
+      },
+      {
+        "question": "Can I call Santa for free?",
+        "answer": "Your browser receives 10 free welcome minutes when it first starts using the service, subject to usage limits. Returning to the page does not refill your balance. Additional minute packs are not currently on sale."
+      },
+      {
+        "question": "Do I need Santa’s phone number to call?",
+        "answer": "No. Start a Santa call here in your browser using your microphone and internet connection. This website does not provide a telephone number or place ordinary phone calls. Your internet provider’s usual charges may apply."
+      },
+      {
+        "question": "Is this a Santa video call or FaceTime call?",
+        "answer": "Voice calls are available for all three characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time."
+      },
+      {
+        "question": "Can I call Santa online without downloading an app?",
+        "answer": "Yes. Open this website in a supported browser, choose Santa, and allow microphone access when you start the call. Installing the website as an app is optional; an internet connection is required."
+      },
+      {
+        "question": "Can Santa call me first or at a scheduled time?",
+        "answer": "No. You start the conversation by choosing Santa and pressing Start the call. This version does not offer incoming telephone calls, scheduled calls, or background dialing."
+      },
+      {
+        "question": "How long can a Santa call last?",
+        "answer": "The preparation screen shows the time available for the selected character and call mode. Each call is limited by the configured duration and your remaining balance. Only connected call time is counted."
+      },
+      {
+        "question": "Can I personalize a Santa call?",
+        "answer": "Yes. Optional first names, ages, wishes, and good deeds can personalize a conversation. You can also call without adding any details. Please avoid sharing sensitive information."
+      },
+      {
+        "question": "Which languages can I use to talk to Santa?",
+        "answer": "The website is currently in English. Conversation settings offer English, Spanish, French, German, Italian, Portuguese, and Chinese; voice quality and recognition can vary by language."
+      },
+      {
+        "question": "Are Santa calls recorded?",
+        "answer": "This application does not save audio recordings or full transcripts in your account. Live audio and conversation text are processed by communication and AI services. The Privacy Policy describes browser storage, call records, and processing."
+      },
+      {
+        "question": "Why is my Santa call not working?",
+        "answer": "Check microphone permission, your sound output, and your internet connection. The preparation panel shows your available minutes and daily call allowance. If a call is already active, end it before trying again. Use the error message’s recovery action; a daily limit may require waiting until the shown reset time."
+      },
+      {
+        "question": "Can I use my minutes on another device or offline?",
+        "answer": "Voice calls require an internet connection. The installed app can show an offline help page, but cannot place offline calls. Minute balances belong to this browser session and are not automatically transferred between devices."
+      }
+    ],
+    "helpTitle": "Help with your Santa call",
+    "helpBody": "If your microphone is blocked, allow access in your browser’s site settings and try again. Check your internet connection, close any duplicate active call, and use headphones if you hear an echo.",
+    "contact": "Contact us",
+    "learnMore": "How it works & FAQs",
+    "shortFaq": "Questions about calling Santa",
+    "allQuestions": "Read the Santa call guide and all FAQs",
+    "backToCalls": "Call Santa online"
+  },
+  "offline": {
+    "title": "The North Pole is a little out of reach.",
+    "description": "You appear to be offline. Connect to the internet to start a voice call or reload the site.",
+    "privacy": "Your calls, profile details, and minute balance are not stored in the offline cache.",
+    "retry": "Try again",
+    "pageTitle": "Offline — Call Santa Claus",
+    "home": "Back to the North Pole",
+    "online": "Your device is back online. Try again when you’re ready."
+  },
+  "agoraReferral": {
+    "logoAlt": "Agora",
+    "badge": "OPEN SOURCE",
+    "title": "Open source on Agora Recipes",
+    "body": "Want to make one of your own? Explore open-source examples and step-by-step guides on Agora Recipes to build and deploy a Christmas voice toy for friends and children.",
+    "cta": "Build your own",
+    "newTab": "Opens in a new tab.",
+    "headerLabel": "Open-source on Agora Recipes"
+  },
+  "machineReadable": {
+    "links": "Links",
+    "website": "Website",
+    "help": "Help",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "recipesCatalog": "Agora Recipes catalog",
+    "recipesStatus": "a separate developer learning resource; a product-specific recipe is not yet published.",
+    "updated": "Updated",
+    "publicNotice": "This is public product information, not personalized account data.",
+    "productInformation": "Product information",
+    "howItWorks": "How it works",
+    "howDescription": "setup, limits and questions.",
+    "publicDocumentation": "Public product documentation",
+    "publicDescription": "Markdown source.",
+    "fullContext": "Full public context",
+    "fullDescription": "product facts and limitations.",
+    "privacyDescription": "actual data handling.",
+    "termsDescription": "use of the experience.",
+    "limitationsTitle": "Important limitations",
+    "limitations": "AI voice role-play with static portraits and an optional Santa video call when available. The avatar is AI-animated, not a real person. No telephone or FaceTime service; your camera is off by default and optional self-preview stays local. Internet and microphone access are required for calls. Duration and usage allowances are set by the operator. Minute purchases are disabled. Website UI is English. Personal balances and profiles are not public documentation."
+  },
+  "season": {
+    "signoff": "With love from the North Pole."
+  },
+  "feedback": {
+    "notifications": "Notifications",
+    "dismiss": "Dismiss notification",
+    "offlineTitle": "You’re offline",
+    "offlineBody": "Calls need an internet connection. Reconnect, then try again.",
+    "onlineTitle": "You’re back online",
+    "onlineBody": "Your connection is restored. You can try your call again.",
+    "actionFailed": "That didn’t work",
+    "checkDetails": "Check your details",
+    "settingsSaved": "Settings saved",
+    "dataCleared": "Your data was cleared",
+    "accountFailed": "We couldn’t load your call balance",
+    "progressNotSaved": "Progress wasn’t saved",
+    "dailyLimitTitle": "Today’s calls are used up",
+    "resetsAt": "Available again {{time}}.",
+    "callsRemaining_one": "Daily allowance: {{count}} call left. Available minutes are also required.",
+    "callsRemaining_other": "Daily allowance: {{count}} calls left. Available minutes are also required.",
+    "networkRemaining_one": "Shared-network allowance: {{count}} call left today. Available minutes are also required.",
+    "networkRemaining_other": "Shared-network allowance: {{count}} calls left today. Available minutes are also required.",
+    "callFailed": "Your call couldn’t continue",
+    "tryAgainHint": "You can try again after checking your connection.",
+    "noRetryHint": "Check Minutes for your remaining call time.",
+    "audioNeedsTap": "Tap to hear your character",
+    "audioNeedsTapBody": "Your browser paused audio playback. Use the play audio button in your call.",
+    "interruptFailed": "We couldn’t stop the reply",
+    "micFailed": "Your microphone couldn’t be changed",
+    "settlementPending": "Your minutes are still being updated",
+    "checkingAvailability": "Checking your call availability…",
+    "preparingCall": "Preparing your call…",
+    "callDownloadFailed": "We couldn’t prepare your call. Check your connection and reload the page.",
+    "reloadPage": "Reload page",
+    "dailyPolicy": "A daily connected-call limit applies to each browser. A shared-network limit also applies. Failed connections do not use a call."
+  },
+  "preparation": {
+    "personalize": "Add a name or wish (optional)",
+    "scope": "Choose who is joining, or add a name and a wish. Changes here are only for this call; your saved settings stay the same.",
+    "who": "Who is joining this call?",
+    "nameHint": "Add a first name, or remove this person to call without their details.",
+    "selected_zero": "No names selected — you can call just as you are.",
+    "selected_one": "1 person selected for this call.",
+    "selected_other": "{{count}} people selected for this call.",
+    "tips": "Call tips"
+  },
+  "video": {
+    "choose": "Call type",
+    "voiceShort": "Voice",
+    "videoShort": "Video",
+    "preview": "Preview",
+    "voice": "Voice call",
+    "video": "Video call",
+    "start": "Start video call",
+    "disclosure": "AI Santa · live animated video",
+    "explanation": "See an AI-animated Santa while you talk, for the time shown before calling. Your camera is off by default. You can turn on a private self-preview during the call; only you can see it.",
+    "pictureUnavailable": "Santa’s picture isn’t coming through.",
+    "unavailable": "Santa video is unavailable. Please try a voice call.",
+    "localPreview": "Your private camera preview",
+    "cameraOn": "Camera on",
+    "cameraOff": "Camera off",
+    "cameraWaiting": "Opening…",
+    "onlyYou": "Only on your device",
+    "cameraError": "Camera unavailable. Allow camera access in your browser to try again. You can keep talking.",
+    "focusSanta": "Focus on Santa",
+    "fullScene": "Show full scene",
+    "preflightDisclosure": "AI video · Microphone required · Camera off by default"
+  },
+  "pwa": {
+    "title": "A little closer to the North Pole",
+    "description": "Add Call Santa to your Home Screen. Open it with one tap and enjoy a full app window.",
+    "install": "Add to Home Screen",
+    "installedTitle": "Your North Pole app is ready",
+    "installedDescription": "Open Call Santa from your Home Screen. Calls need an internet connection.",
+    "close": "Close installation guide",
+    "done": "Got it",
+    "offline": "You’re offline. Calls need an internet connection.",
+    "updateTitle": "A fresh version of Call Santa is ready.",
+    "update": "Update and reopen",
+    "updating": "Updating…",
+    "updateLater": "Finish your call or save your changes and leave this page before updating.",
+    "closeTabs": "Close your other Call Santa tabs or app windows, then try again.",
+    "updateRetry": "The update is not ready yet. Please try again later.",
+    "browserNote": "If you do not see an install option, open this website in Safari on iPhone or Chrome on Android. Installation is optional; you can keep using the website.",
+    "balanceNote": "Calls still need the internet. Installation does not add minutes. Some browsers keep the installed app’s balance and settings separate from the website.",
+    "steps": {
+      "ios": [
+        "Open the browser’s Share menu.",
+        "Choose Add to Home Screen. Turn on Open as Web App if it is shown.",
+        "Tap Add, then open Call Santa from your Home Screen."
+      ],
+      "android": [
+        "Open your browser’s menu.",
+        "Choose Install app or Add to Home screen, then follow the instructions.",
+        "Open Call Santa from your Home Screen."
+      ],
+      "desktop": [
+        "Look for Install in the browser’s address bar or menu.",
+        "Choose Install and follow the browser’s instructions.",
+        "Open Call Santa from your apps. If your browser has no install option, continue using this website."
+      ]
+    },
+    "later": "Later",
+    "installUnavailable": "Your browser could not open the installer. You can follow the steps below instead."
+  }
+}

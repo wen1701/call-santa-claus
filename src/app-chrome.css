@@ -1,0 +1,24 @@
+/* iOS paints the safe area from the page canvas, not only the manifest color. */
+@media (display-mode: standalone) {
+  html:root { background-color: #123d2f; overscroll-behavior-y: none; }
+  body { background-color: #fff9ee; }
+  body::before {
+    content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+    background: #123d2f; pointer-events: none; z-index: 100;
+  }
+}
+html:has(dialog.phone-dialog[open]), html:has(dialog.phone-dialog[open]) body {
+  background-color: #0d2925;
+}
+@media (max-width: 600px) {
+  dialog.call-dialog.phone-dialog { inset: 0; }
+  .call-dialog.phone-dialog:not(:has(.phone-call[data-video=true])) .modal-inner {
+    padding-top: max(28px, env(safe-area-inset-top));
+    padding-left: max(24px, env(safe-area-inset-left));
+    padding-right: max(24px, env(safe-area-inset-right));
+  }
+  html .call-dialog.phone-dialog .phone-call[data-video=true] {
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+}

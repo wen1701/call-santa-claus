@@ -1,0 +1,72 @@
+/* Character cards have one layout owner. Text must never use a zero flex basis. */
+.character-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.character-card { display: grid; grid-template-columns: minmax(120px, .65fr) minmax(0, 1fr); min-width: 0; overflow: hidden; border: 1px solid #d4c29d; border-radius: 22px; background: #fffdf6; box-shadow: 0 5px 0 #e2d5b6; }
+.character-info { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 24px; background: linear-gradient(135deg, #fffdf6, #f7f0dc); }
+.character-info > * { flex: 0 0 auto; min-width: 0; }
+.character-kicker { color: #904834; font-size: 12px; font-weight: 800; line-height: 1.5; }
+.character-info h2 { margin: 0; color: #173f2f; font-size: 28px; line-height: 1.15; letter-spacing: -.5px; overflow-wrap: anywhere; }
+.character-info p { margin: 0; color: #596950; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.character-info .button { min-height: 48px; width: 100%; margin-top: auto; padding: 12px 14px; justify-content: flex-start; gap: 10px; font-size: 14px; line-height: 1.4; border-radius: 12px; }
+.character-call-label { min-width: 0; overflow-wrap: anywhere; }
+.call-arrow { margin-left: auto; }
+.character-mrs-claus .primary { background: #28513b; box-shadow: 0 3px 0 #193c2b; }
+.character-mrs-claus .primary:hover { background: #1a402d; }
+.character-comet .primary { background: #8b5231; box-shadow: 0 3px 0 #673b20; }
+.character-comet .primary:hover { background: #744025; }
+.portrait-button { position: relative; display: block; width: 100%; min-height: 240px; padding: 0; border: 0; overflow: hidden; background: #c5b7a0; }
+.portrait-button picture { position: absolute; inset: 0; display: block; }
+.portrait-button img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; transition: transform .3s; }
+.portrait-button::after { content: ''; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent, #182d249c); pointer-events: none; }
+.portrait-button:focus-visible { outline: 3px solid #f5d584; outline-offset: -5px; }
+.portrait-tag { position: absolute; bottom: 18px; left: 18px; right: 56px; z-index: 1; color: #fff7e1; font-size: 11px; font-weight: 800; line-height: 1.5; letter-spacing: .5px; }
+.portrait-arrow { position: absolute; right: 14px; bottom: 14px; z-index: 1; display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #ffffff75; border-radius: 50%; color: white; }
+.character-ornament { position: absolute; z-index: 2; top: 24px; right: 16px; display: grid; place-items: center; width: 30px; height: 34px; border-radius: 50%; background: #af2940; color: #ffe8b1; border: 1px solid #eebd7d; box-shadow: inset 4px 1px 0 #ffffff18, 0 4px 9px #163d2940; pointer-events: none; }
+.character-ornament::before { content: ''; position: absolute; bottom: 100%; height: 25px; width: 1px; background: #f5d584; }
+.character-ornament::after { content: ''; position: absolute; bottom: 100%; width: 9px; height: 5px; background: #d4b568; border-radius: 2px 2px 0 0; }
+.character-mrs-claus .character-ornament { background: #255b43; }
+.character-comet .character-ornament { background: #ba7735; }
+.character-santa { grid-column: 1 / -1; grid-template-columns: minmax(240px, .85fr) minmax(0, 1.4fr); }
+.character-santa .portrait-button { min-height: 330px; }
+.character-santa .portrait-button img { object-position: center 28%; }
+.character-santa .character-info { padding: 32px; justify-content: center; gap: 14px; }
+.character-santa .character-info h2 { font-size: clamp(32px, 3.2vw, 46px); }
+.character-santa .character-info > p { max-width: 460px; font-size: 15px; }
+.character-santa .character-info .button { max-width: 360px; margin-top: 6px; }
+.character-santa .character-info > .santa-feature-note { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: #4a654a; }
+.santa-feature-note svg { margin-top: 2px; flex-shrink: 0; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .portrait-button:hover img { transform: scale(1.025); } }
+@media (prefers-reduced-motion: reduce) { .portrait-button img { transition: none; } }
+@media (max-width: 1190px) {
+  .character-grid { grid-template-columns: 1fr; }
+  .character-card:not(.character-santa) { grid-template-columns: minmax(140px, .5fr) minmax(0, 1fr); }
+}
+@media (max-width: 1000px) {
+  .character-santa { grid-template-columns: 1fr; }
+  .character-santa .portrait-button { min-height: 0; height: clamp(250px, 55vw, 320px); }
+}
+@media (max-width: 767px) {
+  .character-grid { gap: 22px; }
+  .character-card { border-radius: 18px; }
+  .character-card:not(.character-santa) { grid-template-columns: 105px minmax(0, 1fr); }
+  .character-info { padding: 20px 16px; gap: 10px; }
+  .character-info h2 { font-size: 25px; }
+  .character-kicker { font-size: 11px; }
+  .character-info .button { font-size: 13px; gap: 8px; padding: 12px; }
+  .character-santa .character-info { padding: 24px; }
+  .character-santa .character-info h2 { font-size: 32px; }
+  .character-santa .character-info .button { max-width: none; font-size: 15px; }
+  .character-santa .portrait-button { height: 270px; }
+  .character-card:not(.character-santa) .portrait-tag, .character-card:not(.character-santa) .portrait-arrow { display: none; }
+  .character-ornament { top: 20px; right: 12px; width: 25px; height: 29px; }
+  .character-ornament > svg { width: 14px; height: 14px; }
+}
+@media (max-width: 420px) {
+  .character-card:not(.character-santa) .call-arrow { display: none; }
+}
+@media (max-width: 359px) {
+  .character-card:not(.character-santa) { grid-template-columns: 84px minmax(0, 1fr); }
+  .character-info { padding: 18px 12px; }
+  .character-info p { font-size: 13px; }
+  .character-info h2 { font-size: 23px; }
+  .character-santa .character-info { padding: 22px 20px; }
+}

@@ -1,0 +1,15 @@
+.launch-screen { display: none; }
+@media (display-mode: standalone), (display-mode: fullscreen) {
+  .launch-screen {
+    display: block; position: fixed; inset: 0; z-index: 1000;
+    background: #123d2f; opacity: 1;
+    transition: opacity 160ms ease-out;
+    /* A failed hydration cannot leave the page permanently covered. */
+    animation: launch-release 0s 8s forwards;
+  }
+  .launch-screen picture, .launch-screen img { display: block; width: 100%; height: 100%; }
+  .launch-screen img { object-fit: fill; }
+  .launch-screen[data-phase='leaving'] { opacity: 0; pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) { .launch-screen { transition: none; } }
+@keyframes launch-release { to { visibility: hidden; pointer-events: none; } }
