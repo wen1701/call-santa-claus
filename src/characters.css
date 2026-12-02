@@ -9,6 +9,13 @@
 .character-info .button { min-height: 48px; width: 100%; margin-top: auto; padding: 12px 14px; justify-content: flex-start; gap: 10px; font-size: 14px; line-height: 1.4; border-radius: 12px; }
 .character-call-label { min-width: 0; overflow-wrap: anywhere; }
 .call-arrow { margin-left: auto; }
+.character-elsa { border-color: #b7d2e4; background: #fbfdff; box-shadow: 0 5px 0 #d4e6f2; }
+.character-elsa .character-info { background: linear-gradient(135deg, #fbfdff, #eaf4fb); }
+.character-elsa .character-kicker { color: #24638a; }
+.character-elsa .character-info h2 { color: #163b54; }
+.character-elsa .character-info p { color: #47667a; }
+.character-elsa .primary { background: #26658c; box-shadow: 0 3px 0 #194866; }
+.character-elsa .primary:hover { background: #1d5173; }
 .character-mrs-claus .primary { background: #28513b; box-shadow: 0 3px 0 #193c2b; }
 .character-mrs-claus .primary:hover { background: #1a402d; }
 .character-comet .primary { background: #8b5231; box-shadow: 0 3px 0 #673b20; }
@@ -23,50 +30,53 @@
 .character-ornament { position: absolute; z-index: 2; top: 24px; right: 16px; display: grid; place-items: center; width: 30px; height: 34px; border-radius: 50%; background: #af2940; color: #ffe8b1; border: 1px solid #eebd7d; box-shadow: inset 4px 1px 0 #ffffff18, 0 4px 9px #163d2940; pointer-events: none; }
 .character-ornament::before { content: ''; position: absolute; bottom: 100%; height: 25px; width: 1px; background: #f5d584; }
 .character-ornament::after { content: ''; position: absolute; bottom: 100%; width: 9px; height: 5px; background: #d4b568; border-radius: 2px 2px 0 0; }
+.character-elsa .character-ornament { background: #2c79a8; color: #eef8ff; border-color: #b7dcf2; }
 .character-mrs-claus .character-ornament { background: #255b43; }
 .character-comet .character-ornament { background: #ba7735; }
-.character-santa { grid-column: 1 / -1; grid-template-columns: minmax(240px, .85fr) minmax(0, 1.4fr); }
-.character-santa .portrait-button { min-height: 330px; }
+.character-santa, .character-elsa { grid-column: 1 / -1; grid-template-columns: minmax(240px, .85fr) minmax(0, 1.4fr); }
+.character-santa .portrait-button, .character-elsa .portrait-button { min-height: 330px; }
 .character-santa .portrait-button img { object-position: center 28%; }
-.character-santa .character-info { padding: 32px; justify-content: center; gap: 14px; }
-.character-santa .character-info h2 { font-size: clamp(32px, 3.2vw, 46px); }
-.character-santa .character-info > p { max-width: 460px; font-size: 15px; }
-.character-santa .character-info .button { max-width: 360px; margin-top: 6px; }
-.character-santa .character-info > .santa-feature-note { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: #4a654a; }
+.character-elsa .portrait-button img { object-position: center 22%; }
+.character-santa .character-info, .character-elsa .character-info { padding: 32px; justify-content: center; gap: 14px; }
+.character-santa .character-info h2, .character-elsa .character-info h2 { font-size: clamp(32px, 3.2vw, 46px); }
+.character-santa .character-info > p, .character-elsa .character-info > p { max-width: 460px; font-size: 15px; }
+.character-santa .character-info .button, .character-elsa .character-info .button { max-width: 360px; margin-top: 6px; }
+.character-santa .character-info > .santa-feature-note, .character-elsa .character-info > .santa-feature-note { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: #4a654a; }
+.character-elsa .character-info > .elsa-feature-note { color: #2b5f7f; }
 .santa-feature-note svg { margin-top: 2px; flex-shrink: 0; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .portrait-button:hover img { transform: scale(1.025); } }
 @media (prefers-reduced-motion: reduce) { .portrait-button img { transition: none; } }
 @media (max-width: 1190px) {
   .character-grid { grid-template-columns: 1fr; }
-  .character-card:not(.character-santa) { grid-template-columns: minmax(140px, .5fr) minmax(0, 1fr); }
+  .character-card:not(.character-santa):not(.character-elsa) { grid-template-columns: minmax(140px, .5fr) minmax(0, 1fr); }
 }
 @media (max-width: 1000px) {
-  .character-santa { grid-template-columns: 1fr; }
-  .character-santa .portrait-button { min-height: 0; height: clamp(250px, 55vw, 320px); }
+  .character-santa, .character-elsa { grid-template-columns: 1fr; }
+  .character-santa .portrait-button, .character-elsa .portrait-button { min-height: 0; height: clamp(250px, 55vw, 320px); }
 }
 @media (max-width: 767px) {
   .character-grid { gap: 22px; }
   .character-card { border-radius: 18px; }
-  .character-card:not(.character-santa) { grid-template-columns: 105px minmax(0, 1fr); }
+  .character-card:not(.character-santa):not(.character-elsa) { grid-template-columns: 105px minmax(0, 1fr); }
   .character-info { padding: 20px 16px; gap: 10px; }
   .character-info h2 { font-size: 25px; }
   .character-kicker { font-size: 11px; }
   .character-info .button { font-size: 13px; gap: 8px; padding: 12px; }
-  .character-santa .character-info { padding: 24px; }
-  .character-santa .character-info h2 { font-size: 32px; }
-  .character-santa .character-info .button { max-width: none; font-size: 15px; }
-  .character-santa .portrait-button { height: 270px; }
-  .character-card:not(.character-santa) .portrait-tag, .character-card:not(.character-santa) .portrait-arrow { display: none; }
+  .character-santa .character-info, .character-elsa .character-info { padding: 24px; }
+  .character-santa .character-info h2, .character-elsa .character-info h2 { font-size: 32px; }
+  .character-santa .character-info .button, .character-elsa .character-info .button { max-width: none; font-size: 15px; }
+  .character-santa .portrait-button, .character-elsa .portrait-button { height: 270px; }
+  .character-card:not(.character-santa):not(.character-elsa) .portrait-tag, .character-card:not(.character-santa):not(.character-elsa) .portrait-arrow { display: none; }
   .character-ornament { top: 20px; right: 12px; width: 25px; height: 29px; }
   .character-ornament > svg { width: 14px; height: 14px; }
 }
 @media (max-width: 420px) {
-  .character-card:not(.character-santa) .call-arrow { display: none; }
+  .character-card:not(.character-santa):not(.character-elsa) .call-arrow { display: none; }
 }
 @media (max-width: 359px) {
-  .character-card:not(.character-santa) { grid-template-columns: 84px minmax(0, 1fr); }
+  .character-card:not(.character-santa):not(.character-elsa) { grid-template-columns: 84px minmax(0, 1fr); }
   .character-info { padding: 18px 12px; }
   .character-info p { font-size: 13px; }
   .character-info h2 { font-size: 23px; }
-  .character-santa .character-info { padding: 22px 20px; }
+  .character-santa .character-info, .character-elsa .character-info { padding: 22px 20px; }
 }

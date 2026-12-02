@@ -8,9 +8,9 @@
 
 | 变量 | 含义 |
 |---|---|
-| `SANTA_SYSTEM_PROMPT`, `MRS_SYSTEM_PROMPT`, `COMET_SYSTEM_PROMPT` | 可选的服务端角色指令；留空使用最小示例。 |
-| `SANTA_GREETING`, `MRS_GREETING`, `COMET_GREETING` | 可选开场白，与用户输入数据分开配置。 |
-| `SANTA_VOICE_ID`, `MRS_VOICE_ID`, `COMET_VOICE_ID` | 要通话的每个角色都需配置，使用自己服务商账号有权限的音色。 |
+| `SANTA_SYSTEM_PROMPT`, `ELSA_SYSTEM_PROMPT`, `MRS_SYSTEM_PROMPT`, `COMET_SYSTEM_PROMPT` | 可选的服务端角色指令；留空使用最小示例。 |
+| `SANTA_GREETING`, `ELSA_GREETING`, `MRS_GREETING`, `COMET_GREETING` | 可选开场白，与用户输入数据分开配置。 |
+| `SANTA_VOICE_ID`, `ELSA_VOICE_ID`, `MRS_VOICE_ID`, `COMET_VOICE_ID` | 要通话的每个角色都需配置，使用自己服务商账号有权限的音色。 |
 | `TTS_PROVIDER`, `TTS_MODEL` | 默认 ElevenLabs，也可显式选择托管 MiniMax；模型留空使用示例预设。 |
 | `STT_MODEL` | 托管 `nova-2` 或 `nova-3`；示例默认 `nova-3`。 |
 | `LLM_MODEL` | 托管 `gpt-4o-mini`、`gpt-4.1-mini`、`gpt-5-nano` 或 `gpt-5-mini`；示例默认 `gpt-4o-mini`，可用性取决于项目。 |

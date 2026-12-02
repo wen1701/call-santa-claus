@@ -1,6 +1,6 @@
 # Call Santa Claus
 
-Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.
+Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Princess Elsa, Mrs. Claus, and Comet are here for more winter magic.
 
 ## Start a Santa call in three steps
 
@@ -24,7 +24,7 @@ No. Start a Santa call here in your browser using your microphone and internet c
 
 ### Is this a Santa video call or FaceTime call?
 
-Voice calls are available for all three characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time.
+Voice calls are available for all four characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time.
 
 ### Can I call Santa online without downloading an app?
 

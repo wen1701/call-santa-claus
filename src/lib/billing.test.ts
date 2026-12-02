@@ -21,10 +21,15 @@ describe("server call validation", () => {
     ],
     language: "en",
   };
-  it("accepts calls without profiles or a parent consent field", () =>
+  it("accepts calls without profiles or a parent consent field", () => {
     expect(callSchema.safeParse({ ...valid, children: [] }).success).toBe(
       true,
-    ));
+    );
+    expect(
+      callSchema.safeParse({ ...valid, character: "elsa", children: [] })
+        .success,
+    ).toBe(true);
+  });
   it("rejects unknown characters and excessive profile data", () => {
     expect(
       callSchema.safeParse({ ...valid, character: "unknown" }).success,

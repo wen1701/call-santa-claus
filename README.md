@@ -54,7 +54,7 @@ npm run dev
 
 Open [http://127.0.0.1:5178](http://127.0.0.1:5178), open **Santa** and click **Start the call**. If video is already enabled, select **Voice** first. Allow microphone access when prompted. Say “I'd like a train for Christmas” and listen for Santa's answer. Speak while Santa is talking to try interruption, then hang up.
 
-To try Mrs. Claus and Comet, set `MRS_VOICE_ID` and `COMET_VOICE_ID` respectively, then restart the dev server.
+To try Princess Elsa, Mrs. Claus, and Comet, set `ELSA_VOICE_ID`, `MRS_VOICE_ID`, and `COMET_VOICE_ID` respectively, then restart the dev server.
 
 If you hear silence after connecting, check the Agora project's managed model access, ElevenLabs voice access and credits, and browser playback permissions.
 

@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1] / 'public' / 'images'
-for name in ('santa', 'mrs-claus', 'comet', 'north-pole'):
+for name in ('santa', 'elsa', 'mrs-claus', 'comet', 'north-pole'):
     source = root / f'{name}.png'
     with Image.open(source) as original:
         original = original.convert('RGB')

@@ -3,5 +3,5 @@
   "browserDailyCalls": 10,
   "networkDailyCalls": 30,
   "videoMaxSeconds": 60,
-  "voiceMaxSeconds": { "santa": 300, "mrs-claus": 300, "comet": 180 }
+  "voiceMaxSeconds": { "santa": 300, "elsa": 300, "mrs-claus": 300, "comet": 180 }
 }

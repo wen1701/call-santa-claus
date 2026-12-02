@@ -92,6 +92,7 @@
     "meetYourChristmasFriends": "Talk to Santa and his North Pole friends",
     "readyToChat": "Ready to chat",
     "aChristmasClassic": "A CHRISTMAS CLASSIC",
+    "winterMagic": "WINTER MAGIC",
     "cozyConversations": "COZY CONVERSATIONS",
     "aLittleAdventure": "A LITTLE ADVENTURE",
     "youreInOnTheMagic": "Easy to set up together",
@@ -143,6 +144,7 @@
       }
     ],
     "santaFeature": "A gentle conversation, at your child’s pace.",
+    "elsaFeature": "Snowflake stories, gentle encouragement, and frosty wonder.",
     "optionalPersonalization": "Add a name or wish (optional)",
     "editPersonalization": "Edit optional call details",
     "soundCheck": "Play a test chime",
@@ -250,6 +252,13 @@
       "tag": "A moment just for your child",
       "description": "A familiar ho ho ho, Christmas wishes, and room for your child’s imagination.",
       "greeting": "A warm hello from Santa, ready when your child is."
+    },
+    "elsa": {
+      "name": "Princess Elsa",
+      "short": "Elsa",
+      "tag": "Ice palace stories & snowy magic",
+      "description": "Sparkling snowflakes, brave little dreams, and cozy winter tales from the ice castle.",
+      "greeting": "Hello there! The snowflakes told me a special friend wanted to say hello."
     },
     "mrsClaus": {
       "name": "Mrs. Claus",
@@ -409,7 +418,7 @@
   "publicContent": {
     "eyebrow": "A LITTLE NORTH POLE KNOW-HOW",
     "title": "How to call Santa online",
-    "intro": "Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Mrs. Claus and Comet are here for more North Pole fun.",
+    "intro": "Call Santa Claus online and let your child talk to an AI Santa who listens and responds in real time. Use your browser, microphone, and an internet connection. No download or phone number is needed. Optional details can personalize the call; Princess Elsa, Mrs. Claus, and Comet are here for more winter magic.",
     "howTitle": "Start a Santa call in three steps",
     "steps": [
       {
@@ -441,7 +450,7 @@
       },
       {
         "question": "Is this a Santa video call or FaceTime call?",
-        "answer": "Voice calls are available for all three characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time."
+        "answer": "Voice calls are available for all four characters. When offered in Santa’s call settings, video adds a live AI-animated Santa. It is not FaceTime or a real person. Your camera is off by default; the optional self-preview stays on your device. The preparation screen shows the available call time."
       },
       {
         "question": "Can I call Santa online without downloading an app?",

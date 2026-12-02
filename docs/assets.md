@@ -1,6 +1,6 @@
 # Asset provenance and scope
 
-The project artwork (Santa, Mrs. Claus, Comet, the North Pole scenery, seasonal decorations, phone logo and sharing art) was generated with GPT Image for this project. Runtime exports and available masters are included. No competitor app bundle or downloaded competitor media is included.
+The project artwork (Santa, Princess Elsa, Mrs. Claus, Comet, the North Pole scenery, seasonal decorations, phone logo and sharing art) was AI-generated for this project. Runtime exports and available masters are included. No competitor app bundle or downloaded competitor media is included.
 
 Generated artwork is supplied for this example; the MIT code license does not guarantee exclusive copyright or suitability as someone else's brand. Replace it as appropriate for your product.
 

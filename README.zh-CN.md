@@ -54,7 +54,7 @@ npm run dev
 
 打开 [http://127.0.0.1:5178](http://127.0.0.1:5178)，打开 **Santa** 的通话准备页，点击 **Start the call**。如果已启用视频，先选 **Voice**。按提示允许麦克风访问。试着说一句 “I'd like a train for Christmas.”，听听圣诞老人怎么回答。再试试能否在他说话时打断他，最后挂断。
 
-想试另外两个角色，可分别为 Mrs. Claus 和 Comet 配置 `MRS_VOICE_ID` 和 `COMET_VOICE_ID`，然后重启开发服务。
+想试其他角色，可分别为艾莎公主（Princess Elsa）、Mrs. Claus 和 Comet 配置 `ELSA_VOICE_ID`、`MRS_VOICE_ID` 和 `COMET_VOICE_ID`，然后重启开发服务。
 
 接通后听不到声音时，检查浏览器是否允许播放音频，以及 Agora 项目的托管模型权限、ElevenLabs 的音色访问权限和剩余额度。
 

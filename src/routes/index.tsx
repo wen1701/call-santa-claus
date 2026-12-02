@@ -228,22 +228,22 @@ const HomeLanding = memo(function HomeLanding({ chooseCharacter }: {
         <h2>{t("calls.meetYourChristmasFriends")}</h2>
       </div>
       <div className="character-grid">
-        {characters.map((c, i) => (
+        {characters.map((c) => (
           <article className={`character-card character-${c.id}`} key={c.id}>
             <button
               className="portrait-button"
               onClick={() => chooseCharacter(c.id)}
               aria-label={t("calls.portraitButton", {
                 name: c.name,
-                label: t(["calls.aChristmasClassic", "calls.cozyConversations", "calls.aLittleAdventure"][i]),
+                label: c.label,
               })}
             >
               <picture>
-              <source type="image/avif" srcSet={`/images/${c.id}-384-v2.avif 384w, /images/${c.id}-768-v2.avif 768w`} sizes={c.id === "santa" ? "(max-width: 767px) calc(100vw - 32px), 420px" : "(max-width: 767px) 140px, 300px"} />
+              <source type="image/avif" srcSet={`/images/${c.id}-384-v2.avif 384w, /images/${c.id}-768-v2.avif 768w`} sizes={c.id === "santa" || c.id === "elsa" ? "(max-width: 767px) calc(100vw - 32px), 420px" : "(max-width: 767px) 140px, 300px"} />
               <img
                 src={c.image}
                 srcSet={`/images/${c.id}-384.webp 384w, ${c.image} 768w`}
-                sizes={c.id === "santa" ? "(max-width: 767px) calc(100vw - 32px), 420px" : "(max-width: 767px) 140px, 300px"}
+                sizes={c.id === "santa" || c.id === "elsa" ? "(max-width: 767px) calc(100vw - 32px), 420px" : "(max-width: 767px) 140px, 300px"}
                 width={768}
                 height={1024}
                 alt={c.name}
@@ -254,11 +254,7 @@ const HomeLanding = memo(function HomeLanding({ chooseCharacter }: {
               </picture>
               <span className="character-ornament" aria-hidden="true"><Snowflake size={18} /></span>
               <span className="portrait-tag">
-                {i === 0
-                  ? t("calls.aChristmasClassic")
-                  : i === 1
-                    ? t("calls.cozyConversations")
-                    : t("calls.aLittleAdventure")}
+                {c.label}
               </span>
               <span className="portrait-arrow">
                 <ArrowUpRight size={22} />
@@ -269,6 +265,7 @@ const HomeLanding = memo(function HomeLanding({ chooseCharacter }: {
               <h2>{c.name}</h2>
               <p>{c.description}</p>
               {c.id === 'santa' && <p className="santa-feature-note"><MessageCircle size={18} aria-hidden="true" />{t('calls.santaFeature')}</p>}
+              {c.id === 'elsa' && <p className="santa-feature-note elsa-feature-note"><Sparkles size={18} aria-hidden="true" />{t('calls.elsaFeature')}</p>}
               <ReadyCallButton
                 className="button primary"
                 onClick={() => chooseCharacter(c.id)}

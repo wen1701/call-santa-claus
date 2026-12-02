@@ -8,9 +8,9 @@ Read configuration from untracked `.dev.vars`, and use Cloudflare secrets when d
 
 | Variable | Purpose |
 |---|---|
-| `SANTA_SYSTEM_PROMPT`, `MRS_SYSTEM_PROMPT`, `COMET_SYSTEM_PROMPT` | Optional server-only role instructions; blank uses the minimal example. |
-| `SANTA_GREETING`, `MRS_GREETING`, `COMET_GREETING` | Optional opening line, configured separately from user context. |
-| `SANTA_VOICE_ID`, `MRS_VOICE_ID`, `COMET_VOICE_ID` | Required for each character you call; use IDs accessible to your provider account. |
+| `SANTA_SYSTEM_PROMPT`, `ELSA_SYSTEM_PROMPT`, `MRS_SYSTEM_PROMPT`, `COMET_SYSTEM_PROMPT` | Optional server-only role instructions; blank uses the minimal example. |
+| `SANTA_GREETING`, `ELSA_GREETING`, `MRS_GREETING`, `COMET_GREETING` | Optional opening line, configured separately from user context. |
+| `SANTA_VOICE_ID`, `ELSA_VOICE_ID`, `MRS_VOICE_ID`, `COMET_VOICE_ID` | Required for each character you call; use IDs accessible to your provider account. |
 | `TTS_PROVIDER`, `TTS_MODEL` | ElevenLabs by default; managed MiniMax is an explicit alternative. An unset model uses the documented sample preset. |
 | `STT_MODEL` | Managed `nova-2` or `nova-3`; sample default `nova-3`. |
 | `LLM_MODEL` | Managed `gpt-4o-mini`, `gpt-4.1-mini`, `gpt-5-nano` or `gpt-5-mini`; sample default `gpt-4o-mini`. Availability depends on your project. |

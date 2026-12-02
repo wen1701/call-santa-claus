@@ -3,7 +3,7 @@ import en from "../locales/en.json";
 import type { TFunction } from "i18next";
 import { defaultT } from "../i18n";
 export type { Child, CallInput } from "./schema";
-export const characterIds = ["santa", "mrs-claus", "comet"] as const;
+export const characterIds = ["santa", "elsa", "mrs-claus", "comet"] as const;
 export type CharacterId = (typeof characterIds)[number];
 export const getCharacters = (t: TFunction) => [
   {
@@ -12,10 +12,23 @@ export const getCharacters = (t: TFunction) => [
     short: t("characters.santa.short"),
     image: "/images/santa.webp",
     tag: t("characters.santa.tag"),
+    label: t("calls.aChristmasClassic"),
     description: t("characters.santa.description"),
     greeting: t("characters.santa.greeting"),
     color: "#863b36",
     limit: policy.voiceMaxSeconds.santa,
+  },
+  {
+    id: "elsa" as const,
+    name: t("characters.elsa.name"),
+    short: t("characters.elsa.short"),
+    image: "/images/elsa.webp",
+    tag: t("characters.elsa.tag"),
+    label: t("calls.winterMagic"),
+    description: t("characters.elsa.description"),
+    greeting: t("characters.elsa.greeting"),
+    color: "#2b6e9e",
+    limit: policy.voiceMaxSeconds.elsa,
   },
   {
     id: "mrs-claus" as const,
@@ -23,6 +36,7 @@ export const getCharacters = (t: TFunction) => [
     short: t("characters.mrsClaus.short"),
     image: "/images/mrs-claus.webp",
     tag: t("characters.mrsClaus.tag"),
+    label: t("calls.cozyConversations"),
     description: t("characters.mrsClaus.description"),
     greeting: t("characters.mrsClaus.greeting"),
     color: "#687252",
@@ -34,6 +48,7 @@ export const getCharacters = (t: TFunction) => [
     short: t("characters.comet.short"),
     image: "/images/comet.webp",
     tag: t("characters.comet.tag"),
+    label: t("calls.aLittleAdventure"),
     description: t("characters.comet.description"),
     greeting: t("characters.comet.greeting"),
     color: "#af7346",

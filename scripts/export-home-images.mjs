@@ -3,7 +3,7 @@
 import sharp from 'sharp';
 import { fileURLToPath } from 'node:url';
 const path = name => fileURLToPath(new URL(`../${name}`, import.meta.url));
-for (const name of ['santa', 'mrs-claus', 'comet']) {
+for (const name of ['santa', 'elsa', 'mrs-claus', 'comet']) {
   for (const width of name === 'santa' ? [192, 384, 768] : [384, 768]) {
     await sharp(path(`public/images/${name}.png`)).resize({ width })
       .avif({ quality: 45, effort: 6 })

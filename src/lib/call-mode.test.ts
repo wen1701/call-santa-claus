@@ -12,6 +12,7 @@ describe('video-first Santa preparation', () => {
   });
   it('does not offer video for unsupported characters or unavailable service', () => {
     expect(resolveCallMode('santa', false, 'video')).toBe('voice');
+    expect(resolveCallMode('elsa', true, 'video')).toBe('voice');
     expect(resolveCallMode('mrs-claus', true, 'video')).toBe('voice');
     expect(resolveCallMode('comet', true, null)).toBe('voice');
   });

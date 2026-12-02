@@ -8,12 +8,19 @@ export interface TtsSecrets {
   // Select a voice available to your account for the configured provider.
   TTS_MODEL?: string;
   SANTA_VOICE_ID?: string;
+  ELSA_VOICE_ID?: string;
   MRS_VOICE_ID?: string;
   COMET_VOICE_ID?: string;
 }
 
 function voiceId(env: TtsSecrets, character: CharacterId) {
-  const id = (character === "santa" ? env.SANTA_VOICE_ID : character === "mrs-claus" ? env.MRS_VOICE_ID : env.COMET_VOICE_ID)?.trim();
+  const voices: Record<CharacterId, string | undefined> = {
+    santa: env.SANTA_VOICE_ID,
+    elsa: env.ELSA_VOICE_ID,
+    "mrs-claus": env.MRS_VOICE_ID,
+    comet: env.COMET_VOICE_ID,
+  };
+  const id = voices[character]?.trim();
   if (!id) throw new Error("Character voice is not configured");
   return id;
 }
